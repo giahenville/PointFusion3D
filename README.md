@@ -33,7 +33,7 @@ Python, NumPy, Open3D, Matplotlib and Jupyter/Google Colab.
 pip install -r requirements.txt
 ```
 
-The notebook uses the workshop's data setup. Notebook publication and reproducibility documentation are pending confirmation of redistribution permissions.
+The notebook uses the workshop's data setup. Redistribution permission for the workshop material has been confirmed. Reproducibility documentation will accompany the notebook.
 
 ## Project background and credits
 
