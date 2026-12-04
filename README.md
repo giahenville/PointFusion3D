@@ -8,6 +8,28 @@
 
 PointFusion3D explores the mathematical and computational foundations of spatial AI through point cloud registration. Using Python, NumPy and Open3D, the project demonstrates how noisy, partially overlapping scans can be aligned through iterative rigid transformations.
 
+## Visual results
+
+### Stanford Bunny — partial scan alignment
+
+| Before registration | After ICP |
+| :---: | :---: |
+| ![Two independent bunny scans](assets/bunny-before.png) | ![Aligned bunny scans](assets/bunny-after.png) |
+
+### Indoor room — coarse-to-fine ICP
+
+| Before registration | After ICP |
+| :---: | :---: |
+| ![Perturbed room fragments](assets/room-before.png) | ![Aligned room fragments](assets/room-after.png) |
+
+The room experiment starts from a reference alignment with an intentionally applied rotation and translation.
+
+### Mesh surface sampling
+
+<img src="assets/elmo-sampled.png" alt="Elmo mesh sampled into 20,000 points" width="420">
+
+All figures are saved outputs from the executed project notebook.
+
 ## Registration pipeline
 
 | Stage | Method |
