@@ -47,12 +47,11 @@ Python, NumPy, Open3D, Matplotlib and Jupyter/Google Colab.
 pip install -r requirements.txt
 ```
 
-The notebook uses the workshop's data setup. Redistribution permission for the workshop material has been confirmed. For the simplest reproduction, open the notebook using the Colab badge and select Runtime → Run all. The setup cell installs Open3D and clones the original workshop repository for data when needed. Interactive 3D outputs are omitted from the committed notebook to reduce file size; rerun the visualization cells to regenerate them. Static plots and numerical results are retained.
+Open the notebook using the Colab badge and select Runtime → Run all. The setup cell installs Open3D and clones the original workshop repository for data when needed. Interactive 3D outputs are omitted from the committed notebook to reduce file size; rerun the visualization cells to regenerate them. Static plots and numerical results are retained.
 
 ## Project background and credits
 
-Developed as a personalized project based on the [Reboot × Spatial AI Foundations workshop led by Dwayne Jones](https://github.com/Dwaynekj/3d-portfolio-starter). The workshop provides the reference filtering and correspondence implementations, rigid-fit, plotting and validation scaffolding. Missing exercise implementations were reconstructed with AI assistance following the workshop instructions.
-
+Developed as a personalized project based on the [Reboot × Spatial AI Foundations workshop led by Dwayne Jones](https://github.com/Dwaynekj/3d-portfolio-starter). 
 Datasets: Stanford 3D Scanning Repository (Stanford Bunny), Open3D DemoICPPointClouds, and the workshop Elmo phone scan. Original materials and datasets remain subject to their respective terms.
 
 ## Portfolio
